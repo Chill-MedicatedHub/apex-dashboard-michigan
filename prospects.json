@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "source": "LeafLink customer directory (/api/v2/customers/)",
   "state": "MI",
   "count": 1649,
@@ -5164,6 +5164,17 @@
       "website": ""
     },
     {
+      "name": "Dank Kingz - Detroit",
+      "license": "AU-R-000907",
+      "type": "",
+      "status": "",
+      "city": "Detroit",
+      "state": "MI",
+      "phone": "3134097915",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "Detroit Flower Grove - Detroit",
       "license": "AU-G-C-001069",
       "type": "",
@@ -5501,17 +5512,6 @@
       "city": "Detroit",
       "state": "MI",
       "phone": "3135461000",
-      "email": "",
-      "website": ""
-    },
-    {
-      "name": "Inhale - Detroit",
-      "license": "AU-R-000907",
-      "type": "",
-      "status": "",
-      "city": "Detroit",
-      "state": "MI",
-      "phone": "3134097915",
       "email": "",
       "website": ""
     },
@@ -9455,7 +9455,7 @@
     },
     {
       "name": "King of Budz -  Jackson",
-      "license": "TBD",
+      "license": "AU-R-001640",
       "type": "",
       "status": "",
       "city": "Jackson",
@@ -10907,7 +10907,7 @@
     },
     {
       "name": "Pure - Lapeer",
-      "license": "N/A",
+      "license": "AU-R-000339",
       "type": "",
       "status": "",
       "city": "Lapeer",
@@ -10918,7 +10918,7 @@
     },
     {
       "name": "Pure - Lapeer",
-      "license": "AU-R-000339",
+      "license": "N/A",
       "type": "",
       "status": "",
       "city": "Lapeer",
@@ -17386,7 +17386,7 @@
     },
     {
       "name": "Dispo - Whitmore Lake",
-      "license": "AU-R-000753",
+      "license": "AU-R-000000753 OLD",
       "type": "",
       "status": "",
       "city": "Whitmore Lake",
@@ -17397,7 +17397,7 @@
     },
     {
       "name": "Dispo - Whitmore Lake",
-      "license": "AU-R-000000753 OLD",
+      "license": "AU-R-000753",
       "type": "",
       "status": "",
       "city": "Whitmore Lake",
