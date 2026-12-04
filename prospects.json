@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "source": "LeafLink customer directory (/api/v2/customers/)",
   "state": "MI",
-  "count": 1649,
+  "count": 1651,
   "records": [
     {
       "name": "Clinic Cannabis Company(HOD)",
@@ -2469,17 +2469,6 @@
       "website": ""
     },
     {
-      "name": "PUFF - Bay City MED",
-      "license": "PC-000273",
-      "type": "",
-      "status": "",
-      "city": "Bay City",
-      "state": "MI",
-      "phone": "9897781144",
-      "email": "",
-      "website": "http://www.puffcannaco.com"
-    },
-    {
       "name": "Planted Provisioning - Bay City",
       "license": "AU-R-000872",
       "type": "",
@@ -2489,6 +2478,17 @@
       "phone": "5868172097",
       "email": "",
       "website": "https://www.plantedprovisioning.com"
+    },
+    {
+      "name": "Puff * -*** --",
+      "license": "PC-000273",
+      "type": "",
+      "status": "",
+      "city": "Bay City",
+      "state": "MI",
+      "phone": "9897781144",
+      "email": "",
+      "website": "http://www.puffcannaco.com"
     },
     {
       "name": "Rair - Bay City",
@@ -2536,23 +2536,23 @@
     },
     {
       "name": "Skymint - Bay City",
-      "license": "PC-000294",
-      "type": "",
-      "status": "",
-      "city": "Bay City",
-      "state": "MI",
-      "phone": "9892721745",
-      "email": "",
-      "website": ""
-    },
-    {
-      "name": "Skymint - Bay City",
       "license": "AU-R-000216",
       "type": "",
       "status": "",
       "city": "Bay City",
       "state": "MI",
       "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "name": "Skymint - Bay City",
+      "license": "PC-000294",
+      "type": "",
+      "status": "",
+      "city": "Bay City",
+      "state": "MI",
+      "phone": "9892721745",
       "email": "",
       "website": ""
     },
@@ -5065,6 +5065,17 @@
       "website": "http://www.chroniccity313.com"
     },
     {
+      "name": "Clinic ***",
+      "license": "PC-000668",
+      "type": "",
+      "status": "",
+      "city": "Detroit",
+      "state": "MI",
+      "phone": "3135398666",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "Cloud - Detroit",
       "license": "AU-R-000889",
       "type": "",
@@ -5923,7 +5934,7 @@
       "website": ""
     },
     {
-      "name": "The Clinic - Detroit",
+      "name": "The Clinic Cannabis - Detroit",
       "license": "AU-R-001129",
       "type": "",
       "status": "",
@@ -6227,17 +6238,6 @@
       "city": "Detroit",
       "state": "MI",
       "phone": "",
-      "email": "",
-      "website": ""
-    },
-    {
-      "name": "the clinic detroit",
-      "license": "PC-000668",
-      "type": "",
-      "status": "",
-      "city": "Detroit",
-      "state": "MI",
-      "phone": "3135398666",
       "email": "",
       "website": ""
     },
@@ -11247,7 +11247,7 @@
       "website": "http://www.cannaklub.co"
     },
     {
-      "name": "PUFF - Madison Heights",
+      "name": "PUFF Cannabis - Madison Heights",
       "license": "AU-R-000538",
       "type": "",
       "status": "",
@@ -11265,7 +11265,7 @@
       "city": "MADISON HEIGHTS",
       "state": "MI",
       "phone": "2488821717",
-      "email": "JUSTIN@PUFFCANNACO.COM",
+      "email": "",
       "website": ""
     },
     {
@@ -11611,7 +11611,7 @@
     },
     {
       "name": "Flow Provisioning",
-      "license": "AU-R-000437",
+      "license": "PC-000552",
       "type": "",
       "status": "",
       "city": "Marquette",
@@ -11622,7 +11622,7 @@
     },
     {
       "name": "Flow Provisioning",
-      "license": "PC-000552",
+      "license": "AU-R-000437",
       "type": "",
       "status": "",
       "city": "Marquette",
@@ -11808,6 +11808,17 @@
       "website": ""
     },
     {
+      "name": "Puff - Menominee",
+      "license": "AU-R-001650",
+      "type": "",
+      "status": "",
+      "city": "Menominee",
+      "state": "MI",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "Rize - Menominee",
       "license": "AU-R-001046",
       "type": "",
@@ -11940,7 +11951,7 @@
       "website": ""
     },
     {
-      "name": "PUFF - Monroe",
+      "name": "PUFF Cannabis - Monroe",
       "license": "AU-R-001078",
       "type": "",
       "status": "",
@@ -14053,23 +14064,23 @@
     },
     {
       "name": "Homegrown Cannabis Company - Owosso",
-      "license": "122",
-      "type": "",
-      "status": "",
-      "city": "Owosso",
-      "state": "MI",
-      "phone": "7343949066",
-      "email": "",
-      "website": "https://shophomegrown.com/owosso-recreational/"
-    },
-    {
-      "name": "Homegrown Cannabis Company - Owosso",
       "license": "AU-R-000508",
       "type": "",
       "status": "",
       "city": "Owosso",
       "state": "MI",
       "phone": "9892736030",
+      "email": "",
+      "website": "https://shophomegrown.com/owosso-recreational/"
+    },
+    {
+      "name": "Homegrown Cannabis Company - Owosso",
+      "license": "122",
+      "type": "",
+      "status": "",
+      "city": "Owosso",
+      "state": "MI",
+      "phone": "7343949066",
       "email": "",
       "website": "https://shophomegrown.com/owosso-recreational/"
     },
@@ -14477,6 +14488,17 @@
       "city": "Por",
       "state": "MI",
       "phone": "2693127180",
+      "email": "",
+      "website": ""
+    },
+    {
+      "name": "Good Vibes - Port Huron",
+      "license": "AU-R-001457",
+      "type": "",
+      "status": "",
+      "city": "Port Huron",
+      "state": "MI",
+      "phone": "",
       "email": "",
       "website": ""
     },
@@ -15108,7 +15130,7 @@
       "website": ""
     },
     {
-      "name": "The Clinic - Riverview",
+      "name": "The Clinic Cannabis - Riverview",
       "license": "AU-R-001415",
       "type": "",
       "status": "",
@@ -17386,7 +17408,7 @@
     },
     {
       "name": "Dispo - Whitmore Lake",
-      "license": "AU-R-000000753 OLD",
+      "license": "AU-R-000753",
       "type": "",
       "status": "",
       "city": "Whitmore Lake",
@@ -17397,7 +17419,7 @@
     },
     {
       "name": "Dispo - Whitmore Lake",
-      "license": "AU-R-000753",
+      "license": "AU-R-000000753 OLD",
       "type": "",
       "status": "",
       "city": "Whitmore Lake",
@@ -17694,23 +17716,23 @@
     },
     {
       "name": "The Patient Station",
-      "license": "AU-R-000269",
-      "type": "",
-      "status": "",
-      "city": "Ypsilanti",
-      "state": "MI",
-      "phone": "",
-      "email": "",
-      "website": ""
-    },
-    {
-      "name": "The Patient Station",
       "license": "PC-000154",
       "type": "",
       "status": "",
       "city": "Ypsilanti",
       "state": "MI",
       "phone": "7345449999",
+      "email": "",
+      "website": ""
+    },
+    {
+      "name": "The Patient Station",
+      "license": "AU-R-000269",
+      "type": "",
+      "status": "",
+      "city": "Ypsilanti",
+      "state": "MI",
+      "phone": "",
       "email": "",
       "website": ""
     },
