@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-19",
   "source": "LeafLink customer directory (/api/v2/customers/)",
   "state": "MI",
-  "count": 1656,
+  "count": 1657,
   "records": [
     {
       "name": "Clinic Cannabis Company(HOD)",
@@ -1265,7 +1265,7 @@
       "status": "",
       "city": "Ann Arbor",
       "state": "MI",
-      "phone": "7344182160",
+      "phone": "",
       "email": "",
       "website": ""
     },
@@ -2536,23 +2536,23 @@
     },
     {
       "name": "Skymint - Bay City",
-      "license": "PC-000294",
-      "type": "",
-      "status": "",
-      "city": "Bay City",
-      "state": "MI",
-      "phone": "9892721745",
-      "email": "",
-      "website": ""
-    },
-    {
-      "name": "Skymint - Bay City",
       "license": "AU-R-000216",
       "type": "",
       "status": "",
       "city": "Bay City",
       "state": "MI",
       "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "name": "Skymint - Bay City",
+      "license": "PC-000294",
+      "type": "",
+      "status": "",
+      "city": "Bay City",
+      "state": "MI",
+      "phone": "9892721745",
       "email": "",
       "website": ""
     },
@@ -4054,7 +4054,7 @@
     },
     {
       "name": "Nirvana Center Center Line",
-      "license": "AU-R-000390",
+      "license": "PC-000454",
       "type": "",
       "status": "",
       "city": "Center Line",
@@ -4065,7 +4065,7 @@
     },
     {
       "name": "Nirvana Center Center Line",
-      "license": "PC-000454",
+      "license": "AU-R-000390",
       "type": "",
       "status": "",
       "city": "Center Line",
@@ -4351,17 +4351,6 @@
     },
     {
       "name": "The River Provisioning",
-      "license": "PC-000248",
-      "type": "",
-      "status": "",
-      "city": "Chesaning",
-      "state": "MI",
-      "phone": "9893232222",
-      "email": "",
-      "website": "https://www.theriverprovisioning.com"
-    },
-    {
-      "name": "The River Provisioning",
       "license": "AU-R-000177",
       "type": "",
       "status": "",
@@ -4370,6 +4359,17 @@
       "phone": "",
       "email": "",
       "website": ""
+    },
+    {
+      "name": "The River Provisioning",
+      "license": "PC-000248",
+      "type": "",
+      "status": "",
+      "city": "Chesaning",
+      "state": "MI",
+      "phone": "9893232222",
+      "email": "",
+      "website": "https://www.theriverprovisioning.com"
     },
     {
       "name": "High Q Cannabis - Chesterfield",
@@ -5033,7 +5033,7 @@
     },
     {
       "name": "Better Cannabis - Detroit",
-      "license": "AU-R-001689",
+      "license": "AU-R-001486",
       "type": "",
       "status": "",
       "city": "Detroit",
@@ -5044,7 +5044,7 @@
     },
     {
       "name": "Better Cannabis - Detroit",
-      "license": "AU-R-001486",
+      "license": "AU-R-001689",
       "type": "",
       "status": "",
       "city": "Detroit",
@@ -5357,7 +5357,7 @@
       "status": "",
       "city": "Detroit",
       "state": "MI",
-      "phone": "",
+      "phone": "5865543870",
       "email": "",
       "website": ""
     },
@@ -11808,6 +11808,17 @@
       "website": ""
     },
     {
+      "name": "Highwire Farms - Menominee",
+      "license": "AU-R-001651",
+      "type": "",
+      "status": "",
+      "city": "Menominee",
+      "state": "MI",
+      "phone": "3177090470",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "Lume - Menominee",
       "license": "AU-R-001086",
       "type": "",
@@ -12534,17 +12545,6 @@
       "website": ""
     },
     {
-      "name": "JOYOLOGY - Mt Clemens (Malow CT)",
-      "license": "AU-R-001443",
-      "type": "",
-      "status": "",
-      "city": "Mt Clemens",
-      "state": "MI",
-      "phone": "",
-      "email": "",
-      "website": ""
-    },
-    {
       "name": "Joyology - Mt Clemens",
       "license": "AU-R-99999",
       "type": "",
@@ -12552,6 +12552,17 @@
       "city": "Mt Clemens",
       "state": "MI",
       "phone": "2484648860",
+      "email": "",
+      "website": ""
+    },
+    {
+      "name": "Joyology - Mt Clemens (Malow Street)",
+      "license": "AU-R-001443",
+      "type": "",
+      "status": "",
+      "city": "Mt Clemens",
+      "state": "MI",
+      "phone": "",
       "email": "",
       "website": ""
     },
@@ -14525,17 +14536,6 @@
       "website": ""
     },
     {
-      "name": "High Club Cannabis Co. - Port Huron",
-      "license": "AU-R-001261",
-      "type": "",
-      "status": "",
-      "city": "Port Huron",
-      "state": "MI",
-      "phone": "8104799889",
-      "email": "",
-      "website": ""
-    },
-    {
       "name": "Moses Roses - Port Huron",
       "license": "AU-R-001167",
       "type": "",
@@ -14543,6 +14543,17 @@
       "city": "Port Huron",
       "state": "MI",
       "phone": "1248703029",
+      "email": "",
+      "website": ""
+    },
+    {
+      "name": "RUSH - Port Huron",
+      "license": "AU-R-001261",
+      "type": "",
+      "status": "",
+      "city": "Port Huron",
+      "state": "MI",
+      "phone": "8104799889",
       "email": "",
       "website": ""
     },
@@ -15669,13 +15680,13 @@
       "website": ""
     },
     {
-      "name": "Northern Light Cannabis Co.",
+      "name": "Northern Light Cannabis Co. - Sault Ste. Marie",
       "license": "TMB-G-000002",
       "type": "",
       "status": "",
       "city": "Sault Ste. Marie",
       "state": "MI",
-      "phone": "(906) 248-8630",
+      "phone": "9062488630",
       "email": "",
       "website": "https://www.northernlightcannabis.com"
     },
@@ -15879,17 +15890,6 @@
     },
     {
       "name": "Ounces",
-      "license": "PC-000758",
-      "type": "",
-      "status": "",
-      "city": "Sturgis",
-      "state": "MI",
-      "phone": "",
-      "email": "",
-      "website": ""
-    },
-    {
-      "name": "Ounces",
       "license": "AU-R-000627",
       "type": "",
       "status": "",
@@ -15898,6 +15898,17 @@
       "phone": "2694577321",
       "email": "",
       "website": "http://ouncesmi.com"
+    },
+    {
+      "name": "Ounces",
+      "license": "PC-000758",
+      "type": "",
+      "status": "",
+      "city": "Sturgis",
+      "state": "MI",
+      "phone": "",
+      "email": "",
+      "website": ""
     },
     {
       "name": "PUFF - Sturgis",
