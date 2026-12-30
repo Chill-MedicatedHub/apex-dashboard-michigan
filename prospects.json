@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-30",
   "source": "LeafLink customer directory (/api/v2/customers/)",
   "state": "MI",
-  "count": 1657,
+  "count": 1660,
   "records": [
     {
       "name": "Clinic Cannabis Company(HOD)",
@@ -1265,7 +1265,7 @@
       "status": "",
       "city": "Ann Arbor",
       "state": "MI",
-      "phone": "",
+      "phone": "7344182160",
       "email": "",
       "website": ""
     },
@@ -2448,7 +2448,7 @@
     },
     {
       "name": "Nirvana Center Bay City",
-      "license": "PC-000636",
+      "license": "AU-R-000474",
       "type": "",
       "status": "",
       "city": "Bay City",
@@ -2459,7 +2459,7 @@
     },
     {
       "name": "Nirvana Center Bay City",
-      "license": "AU-R-000474",
+      "license": "PC-000636",
       "type": "",
       "status": "",
       "city": "Bay City",
@@ -4351,17 +4351,6 @@
     },
     {
       "name": "The River Provisioning",
-      "license": "AU-R-000177",
-      "type": "",
-      "status": "",
-      "city": "Chesaning",
-      "state": "MI",
-      "phone": "",
-      "email": "",
-      "website": ""
-    },
-    {
-      "name": "The River Provisioning",
       "license": "PC-000248",
       "type": "",
       "status": "",
@@ -4370,6 +4359,17 @@
       "phone": "9893232222",
       "email": "",
       "website": "https://www.theriverprovisioning.com"
+    },
+    {
+      "name": "The River Provisioning",
+      "license": "AU-R-000177",
+      "type": "",
+      "status": "",
+      "city": "Chesaning",
+      "state": "MI",
+      "phone": "",
+      "email": "",
+      "website": ""
     },
     {
       "name": "High Q Cannabis - Chesterfield",
@@ -5285,6 +5285,17 @@
       "website": ""
     },
     {
+      "name": "Green ***",
+      "license": "PC-000600",
+      "type": "",
+      "status": "",
+      "city": "Detroit",
+      "state": "MI",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "Green Acres - 8 Mile",
       "license": "AU-R-000912",
       "type": "",
@@ -5293,17 +5304,6 @@
       "state": "MI",
       "phone": "3136362257",
       "email": "remedy313detroit@gmail.com",
-      "website": ""
-    },
-    {
-      "name": "Green Acres - Detroit MED",
-      "license": "PC-000600",
-      "type": "",
-      "status": "",
-      "city": "Detroit",
-      "state": "MI",
-      "phone": "",
-      "email": "",
       "website": ""
     },
     {
@@ -10115,7 +10115,7 @@
     },
     {
       "name": "Green Pharm - Kalkaska",
-      "license": "AU-R-000299",
+      "license": "AU-R-001631",
       "type": "",
       "status": "",
       "city": "Kalkaska",
@@ -10203,7 +10203,7 @@
     },
     {
       "name": "The Botanical Company - Kalkaska",
-      "license": "AU-R-000504",
+      "license": "PC-000596",
       "type": "",
       "status": "",
       "city": "Kalkaska",
@@ -10214,7 +10214,7 @@
     },
     {
       "name": "The Botanical Company - Kalkaska",
-      "license": "PC-000596",
+      "license": "AU-R-000504",
       "type": "",
       "status": "",
       "city": "Kalkaska",
@@ -10929,7 +10929,7 @@
     },
     {
       "name": "Pure - Lapeer",
-      "license": "N/A",
+      "license": "AU-R-000339",
       "type": "",
       "status": "",
       "city": "Lapeer",
@@ -10940,7 +10940,7 @@
     },
     {
       "name": "Pure - Lapeer",
-      "license": "AU-R-000339",
+      "license": "N/A",
       "type": "",
       "status": "",
       "city": "Lapeer",
@@ -11413,7 +11413,7 @@
     },
     {
       "name": "Green Pharm - Mancelona",
-      "license": "AU-R-000971",
+      "license": "AU-R-001630",
       "type": "",
       "status": "",
       "city": "Mancelona",
@@ -13843,6 +13843,17 @@
       "website": ""
     },
     {
+      "name": "Joyology - Niles",
+      "license": "AU-R-001618",
+      "type": "",
+      "status": "",
+      "city": "Niles",
+      "state": "MI",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "Origins MI LLC",
       "license": "AU-P-000498",
       "type": "",
@@ -13982,6 +13993,28 @@
       "city": "Orion Township",
       "state": "MI",
       "phone": "2484648860",
+      "email": "",
+      "website": ""
+    },
+    {
+      "name": "Revive",
+      "license": "AU-R-001657",
+      "type": "",
+      "status": "",
+      "city": "Ortonville",
+      "state": "MI",
+      "phone": "",
+      "email": "Calyxicannabis@gmail.com",
+      "website": ""
+    },
+    {
+      "name": "American Grown Oscoda",
+      "license": "AU-R-001623",
+      "type": "",
+      "status": "",
+      "city": "Oscoda",
+      "state": "MI",
+      "phone": "",
       "email": "",
       "website": ""
     },
@@ -14536,6 +14569,17 @@
       "website": ""
     },
     {
+      "name": "HIGH CLUB - Port Huron",
+      "license": "AU-R-001261",
+      "type": "",
+      "status": "",
+      "city": "Port Huron",
+      "state": "MI",
+      "phone": "8104799889",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "Moses Roses - Port Huron",
       "license": "AU-R-001167",
       "type": "",
@@ -14543,17 +14587,6 @@
       "city": "Port Huron",
       "state": "MI",
       "phone": "1248703029",
-      "email": "",
-      "website": ""
-    },
-    {
-      "name": "RUSH - Port Huron",
-      "license": "AU-R-001261",
-      "type": "",
-      "status": "",
-      "city": "Port Huron",
-      "state": "MI",
-      "phone": "8104799889",
       "email": "",
       "website": ""
     },
@@ -15593,7 +15626,7 @@
     },
     {
       "name": "CHO - Saranac",
-      "license": "AU-R-000575",
+      "license": "AU-R-001655",
       "type": "",
       "status": "",
       "city": "Saranac",
@@ -15890,17 +15923,6 @@
     },
     {
       "name": "Ounces",
-      "license": "AU-R-000627",
-      "type": "",
-      "status": "",
-      "city": "Sturgis",
-      "state": "MI",
-      "phone": "2694577321",
-      "email": "",
-      "website": "http://ouncesmi.com"
-    },
-    {
-      "name": "Ounces",
       "license": "PC-000758",
       "type": "",
       "status": "",
@@ -15909,6 +15931,17 @@
       "phone": "",
       "email": "",
       "website": ""
+    },
+    {
+      "name": "Ounces",
+      "license": "AU-R-000627",
+      "type": "",
+      "status": "",
+      "city": "Sturgis",
+      "state": "MI",
+      "phone": "2694577321",
+      "email": "",
+      "website": "http://ouncesmi.com"
     },
     {
       "name": "PUFF - Sturgis",
@@ -16209,7 +16242,7 @@
     },
     {
       "name": "Green Pharm - Traverse City",
-      "license": "AU-R-000953",
+      "license": "AU-R-001632",
       "type": "",
       "status": "",
       "city": "Traverse City",
